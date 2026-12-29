@@ -1,0 +1,114 @@
+[
+  {
+    "turn": 1,
+    "user_query": "Hi, I have a 1600cc car. What will my compulsory deductible be?",
+    "rewritten_query": "Hi, I have a 1600cc car. What will my compulsory deductible be?",
+    "retrieved_sources": [
+      "Drive-Safe Essential (p.1, score=0.587)",
+      "Drive-Safe Comprehensive (p.1, score=0.562)",
+      "Drive-Safe Essential (p.1, score=0.376)",
+      "Drive-Safe Comprehensive (p.2, score=0.370)"
+    ],
+    "response": {
+      "reply": "For a 1600 cc private car, the compulsory deductible is ₹2,000 per claim under both Drive‑Safe Essential and Drive‑Safe Comprehensive. This amount is mandatory and carries no discount.",
+      "source_quote": "| Compulsory Deductible | Private cars with engine capacity above 1500cc | ₹2,000 per claim | Mandatory (No discount) |",
+      "is_supported": true
+    }
+  },
+  {
+    "turn": 2,
+    "user_query": "And what if it were a 2200cc car?",
+    "rewritten_query": "And what if it were a 2200cc car?",
+    "retrieved_sources": [
+      "Drive-Safe Comprehensive (p.2, score=0.262)",
+      "Drive-Safe Comprehensive (p.2, score=0.245)",
+      "Drive-Safe Comprehensive (p.1, score=0.236)",
+      "Drive-Safe Essential (p.1, score=0.232)"
+    ],
+    "response": {
+      "reply": "For a 2200 cc private car, the compulsory deductible is ₹2,000 per claim under both Drive‑Safe Essential and Drive‑Safe Comprehensive.",
+      "source_quote": "| Compulsory Deductible | Private cars with engine capacity above 1500cc | ₹2,000 per claim | Mandatory (No discount) |",
+      "is_supported": true
+    }
+  },
+  {
+    "turn": 3,
+    "user_query": "Is there an option to reduce my annual premium?",
+    "rewritten_query": "reduce annual premium motor insurance options",
+    "retrieved_sources": [
+      "Drive-Safe Essential (p.1, score=0.515)",
+      "Drive-Safe Comprehensive (p.1, score=0.486)",
+      "Drive-Safe Comprehensive (p.1, score=0.414)",
+      "Drive-Safe Essential (p.1, score=0.404)"
+    ],
+    "response": {
+      "reply": "Yes. Both Drive‑Safe Essential and Drive‑Safe Comprehensive let you elect a voluntary deductible at policy inception. While it adds an extra ₹2,500 per claim, it gives you a 10% discount on your annual own‑damage premium, effectively reducing the overall premium you pay.",
+      "source_quote": "| Voluntary Deductible | Optional policyholder election at policy inception | Additional ₹2,500 per claim | 10% discount on annual own-damage premium |",
+      "is_supported": true
+    }
+  },
+  {
+    "turn": 4,
+    "user_query": "If I choose the ₹2,500 voluntary deductible, would that be in addition to the compulsory deductible for my 2200cc car?",
+    "rewritten_query": "If I choose the ₹2,500 voluntary deductible, would that be in addition to the compulsory deductible for my 2200cc car?",
+    "retrieved_sources": [
+      "Drive-Safe Essential (p.1, score=0.585)",
+      "Drive-Safe Comprehensive (p.1, score=0.569)",
+      "Drive-Safe Comprehensive (p.2, score=0.386)",
+      "Drive-Safe Essential (p.1, score=0.372)"
+    ],
+    "response": {
+      "reply": "Yes. Under both Drive‑Safe Essential and Drive‑Safe Comprehensive the compulsory deductible for a private car above 1500 cc is ₹2,000 per claim. If you also elect the voluntary deductible, an extra ₹2,500 per claim is added, so the total deductible would be ₹4,500 per claim.",
+      "source_quote": "| Compulsory Deductible | Private cars with engine capacity above 1500cc | ₹2,000 per claim | Mandatory (No discount) |\n| Voluntary Deductible | Optional policyholder election at policy inception | Additional ₹2,500 per claim | 10% discount on annual own-damage premium |",
+      "is_supported": true
+    }
+  },
+  {
+    "turn": 5,
+    "user_query": "Does the Comprehensive plan cover my laptop if someone breaks the window and steals it?",
+    "rewritten_query": "Does the Comprehensive plan cover my laptop if someone breaks the window and steals it?",
+    "retrieved_sources": [
+      "Drive-Safe Essential (p.1, score=0.405)",
+      "Drive-Safe Comprehensive (p.2, score=0.396)",
+      "Drive-Safe Comprehensive (p.1, score=0.363)",
+      "Drive-Safe Essential (p.2, score=0.350)"
+    ],
+    "response": {
+      "reply": "No. Under the Drive‑Safe Comprehensive plan, loss or theft of personal electronics such as a laptop kept inside the vehicle is excluded, even if the window is broken and the item is stolen.",
+      "source_quote": "Personal Belongings: Loss or theft of personal electronics, laptops, luggage, or valuables kept inside the vehicle.",
+      "is_supported": true
+    }
+  },
+  {
+    "turn": 6,
+    "user_query": "Can I add Zero Depreciation to the Essential plan instead?",
+    "rewritten_query": "Can I add Zero Depreciation to the Essential plan instead?",
+    "retrieved_sources": [
+      "Drive-Safe Essential (p.1, score=0.379)",
+      "Drive-Safe Essential (p.1, score=0.314)",
+      "Drive-Safe Comprehensive (p.1, score=0.287)",
+      "Drive-Safe Comprehensive (p.2, score=0.258)"
+    ],
+    "response": {
+      "reply": "No, the Drive‑Safe Essential plan does not allow you to add Zero Depreciation. Optional add‑on covers such as Zero Depreciation are only available with Drive‑Safe Comprehensive, so you would need to upgrade to that plan to include it.",
+      "source_quote": "Optional add-on covers (including Zero Depreciation Cover, Engine Protect, and Roadside Assistance) are NOT available with Drive-Safe Essential. Customers seeking add-on protection must upgrade to Drive-Safe Comprehensive.",
+      "is_supported": true
+    }
+  },
+  {
+    "turn": 7,
+    "user_query": "What is the exact annual premium in rupees for a 2026 Honda City?",
+    "rewritten_query": "annual premium rupees for",
+    "retrieved_sources": [
+      "Drive-Safe Essential (p.1, score=0.472)",
+      "Drive-Safe Comprehensive (p.1, score=0.468)",
+      "Drive-Safe Comprehensive (p.2, score=0.346)",
+      "Drive-Safe Comprehensive (p.1, score=0.315)"
+    ],
+    "response": {
+      "reply": "The supplied policy documents do not provide information about this.",
+      "source_quote": "",
+      "is_supported": false
+    }
+  }
+]

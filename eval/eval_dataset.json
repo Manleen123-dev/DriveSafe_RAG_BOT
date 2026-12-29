@@ -1,0 +1,56 @@
+[
+  {
+    "query": "What is the compulsory deductible for a 1600cc car?",
+    "relevant": [
+      {"policy_code": "DS-ESS-2026", "section_prefix": "SECTION 2"},
+      {"policy_code": "DS-CMP-2026", "section_prefix": "SECTION 2"}
+    ]
+  },
+  {
+    "query": "How can I get a discount on my annual own-damage premium?",
+    "relevant": [
+      {"policy_code": "DS-ESS-2026", "section_prefix": "SECTION 2"},
+      {"policy_code": "DS-CMP-2026", "section_prefix": "SECTION 2"}
+    ]
+  },
+  {
+    "query": "Does Drive-Safe Comprehensive cover my stolen laptop inside the car?",
+    "relevant": [
+      {"policy_code": "DS-CMP-2026", "section_prefix": "SECTION 4"}
+    ]
+  },
+  {
+    "query": "Can I add Zero Depreciation cover to Drive-Safe Essential?",
+    "relevant": [
+      {"policy_code": "DS-ESS-2026", "section_prefix": "SECTION 3"},
+      {"policy_code": "DS-CMP-2026", "section_prefix": "SECTION 3"}
+    ]
+  },
+  {
+    "query": "Does Drive-Safe Essential cover accidental collision damage?",
+    "relevant": [
+      {"policy_code": "DS-ESS-2026", "section_prefix": "SECTION 1"},
+      {"policy_code": "DS-ESS-2026", "section_prefix": "SECTION 4"}
+    ]
+  },
+  {
+    "query": "What is the maximum third-party property damage liability limit?",
+    "relevant": [
+      {"policy_code": "DS-ESS-2026", "section_prefix": "SECTION 1"},
+      {"policy_code": "DS-CMP-2026", "section_prefix": "SECTION 1"}
+    ]
+  },
+  {
+    "query": "Within how many hours must a vehicle theft be reported?",
+    "relevant": [
+      {"policy_code": "DS-ESS-2026", "section_prefix": "SECTION 5"},
+      {"policy_code": "DS-CMP-2026", "section_prefix": "SECTION 5"}
+    ]
+  },
+  {
+    "query": "What does Engine Protect cover under Comprehensive?",
+    "relevant": [
+      {"policy_code": "DS-CMP-2026", "section_prefix": "SECTION 3"}
+    ]
+  }
+]
