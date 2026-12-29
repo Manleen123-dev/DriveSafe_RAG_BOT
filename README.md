@@ -127,7 +127,6 @@ Copy `.env.example` to `.env` and set your Groq API key:
 ```env
 GROQ_API_KEY=your_groq_api_key_here
 ```
-Never commit `.env` or `.streamlit/secrets.toml` to version control.
 
 ## 17. How to Run the Application
 ```bash
